@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 5753592,
       "digest": "sha256:f6fa1ec0fcebddb497bc3987c87cc63b01951d0ee0bfd5b0fee1aa44221ce00e",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-08-11T10:45:45Z",
       "updated_at": "2026-08-11T10:45:45Z",
       "browser_download_url": "https://github.com/emprcl/runal/releases/download/v0.13.0/runal_0.13.0_darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 5712421,
       "digest": "sha256:36b7017631b5a2a02e0c25617186acd19b407bb3cd8befb4daa7390df8e8fc70",
-      "download_count": 179,
+      "download_count": 181,
       "created_at": "2026-08-11T10:45:46Z",
       "updated_at": "2026-08-11T10:45:46Z",
       "browser_download_url": "https://github.com/emprcl/runal/releases/download/v0.13.0/runal_0.13.0_linux_amd64.tar.gz"
