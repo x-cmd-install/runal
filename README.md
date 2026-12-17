@@ -47,12 +47,12 @@ Total: **5,200** lines of code across **86** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-17 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-19 | 2 | 0 | 3 | 0 | 1 | 3 |
-| 360d | 2025-12-21 | 4 | 0 | 3 | 1 | 2 | 12 |
-| last720d | 2024-12-26 | 24 | 13 | 3 | 26 | 6 | 297 |
+| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-18 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-18 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last180d | 2026-06-20 | 2 | 0 | 3 | 0 | 1 | 3 |
+| 360d | 2025-12-22 | 4 | 0 | 3 | 1 | 2 | 12 |
+| last720d | 2024-12-27 | 24 | 13 | 3 | 26 | 6 | 292 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for runal lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:26:07Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:59:00Z._
